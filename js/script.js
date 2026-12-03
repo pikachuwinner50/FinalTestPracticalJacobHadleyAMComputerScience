@@ -129,19 +129,7 @@ setInterval(function () {
     updatePet();
 }, 1000);
 
-function newGame() {
-    // Reset stats
-    hunger = 50;
-    happiness = 50;
-    peopleEaten = 0;
-    thingsBurned = 0;
-    sufferingBasked = 0;
-    // Reset the pet's face and message
-    petFace.textContent = "(ᵔᴥᵔ)";
-    petMessage.textContent = "Hello! Let's blow something up!";
-    // Enable all buttons
-    buttons.forEach(button => button.disabled = false);
-}
+
 
 // START THE GAME
 updatePet();
